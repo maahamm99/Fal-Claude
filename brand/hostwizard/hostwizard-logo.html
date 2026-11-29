@@ -1,0 +1,38 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:U;font-weight:800;src:url(fonts/urbanist-latin-800-normal.woff2)}
+body{margin:0;background:#0A1640;width:1400px;height:360px;display:flex;align-items:center;justify-content:center}
+</style></head><body>
+<div id="logo"></div>
+<script>
+// Build the logo as a single SVG (text converted at runtime to SVG <text> with the embedded font)
+const blue = "#8FB3F5", white = "#FFFFFF", gold = "#F2C84B";
+function mark() {
+  let s = "";
+  const k = 0.577, sw = 2.5, L = 6, R = 44, C = 25;
+  for (let i = 0; i < 4; i++) {
+    const ay = 4 + 4.2 * i, by = 42 - 4.2 * i;
+    const lu = C - (19 - 4.4 * i), ru = R, ll = L, rl = C + (19 - 4.4 * i);
+    const cu = i % 2 ? blue : white, cl = i % 2 ? white : blue;
+    s += `<polyline points="${lu},${ay + (C - lu) * k} ${C},${ay} ${ru},${ay + (ru - C) * k}" fill="none" stroke="${cu}" stroke-width="${sw}" stroke-linecap="butt" stroke-linejoin="miter"/>`;
+    s += `<polyline points="${ll},${by - (C - ll) * k} ${C},${by} ${rl},${by - (rl - C) * k}" fill="none" stroke="${cl}" stroke-width="${sw}" stroke-linecap="butt" stroke-linejoin="miter"/>`;
+  }
+  s += `<circle cx="${C - 1}" cy="23" r="3.6" fill="${white}"/><circle cx="${C + 1.8}" cy="20.4" r="1.4" fill="${gold}"/>`;
+  return `<svg viewBox="0 0 50 46" width="100%" height="100%">${s}</svg>`;
+}
+function star(x, y, r, col) { return `<path d="M${x} ${y - r} Q${x + r * .16} ${y - r * .16} ${x + r} ${y} Q${x + r * .16} ${y + r * .16} ${x} ${y + r} Q${x - r * .16} ${y + r * .16} ${x - r} ${y} Q${x - r * .16} ${y - r * .16} ${x} ${y - r}Z" fill="${col}"/>`; }
+function hat() {
+  const d = `M2 58 C 9 57.5, 13 55, 17 51 C 21 38, 27 24, 37 15 C 44 9, 53 5, 63 4 C 56 8, 51 13, 48 19 C 45 28, 45.5 42, 50 50 C 53 54.5, 59 57, 68 58 Z`;
+  const arch = `M25 58 C 25 51, 28.5 47.5, 33 47.5 C 37.5 47.5, 41 51, 41 58 Z`;
+  return `<svg viewBox="0 0 70 64" width="100%" height="100%"><path d="${d}" fill="${white}"/><path d="${arch}" fill="#0A1640" class="hole"/>${star(33, 33, 7.2, gold)}${star(55.5, 19, 3.8, gold)}${star(62.5, 11, 1.9, gold)}</svg>`;
+}
+window.build = (bg) => {
+  const el = document.getElementById('logo');
+  el.innerHTML = `<div style="display:flex;align-items:center;gap:30px">
+    <div style="width:150px;height:138px">${mark()}</div>
+    <div style="display:flex;align-items:flex-end;font:800 96px/1 U;letter-spacing:.06em;color:#fff">
+      <span>HOSTWIZ</span><span style="display:inline-block;width:108px;height:98px;margin:0 4px -6px -10px">${hat()}</span><span>RD</span>
+    </div></div>`;
+  el.querySelectorAll('.hole').forEach(h => h.setAttribute('fill', bg || '#0A1640'));
+};
+build();
+</script></body></html>
