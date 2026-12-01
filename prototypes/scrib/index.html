@@ -15,7 +15,7 @@
 
 :root {
   --cobalt: #1736A0; --cobalt-d: #0D2170; --night: #0A1450;
-  --pink: #FF4F8B; --pink-l: #FFD3E2; --lime: #C6E115; --lime-l: #F1F8C4;
+  --oyster: #EFEBE1; --oyster-d: #E2DDD0; --black: #0B0C10; --blue-l: #D8E0FA; --blue-m: #3B5FD9;
   --paper: #FBFAF6; --ink: #14172B; --mute: #6A6F86; --line: #E6E4DC;
   --display: "Anton", Impact, sans-serif; --serif: "Instrument Serif", Georgia, serif; --ui: "Poppins", system-ui, sans-serif;
 }
@@ -32,8 +32,8 @@ body { font-family: var(--ui); color: var(--ink); background: var(--cobalt); -we
 .menubar b { font-weight: 600; }
 .menubar .r { margin-left: auto; display: flex; gap: 14px; opacity: .9; }
 .menubar .mk { display: inline-flex; align-items: center; gap: 6px; }
-.menubar .mk i { width: 14px; height: 14px; border-radius: 4px; background: var(--pink); display: inline-block; position: relative; }
-.menubar .mk i::after { content: ""; position: absolute; left: 3px; top: 3px; width: 2px; height: 8px; background: var(--lime); border-radius: 1px; }
+.menubar .mk i { width: 14px; height: 14px; border-radius: 4px; background: var(--black); display: inline-block; position: relative; box-shadow: inset 0 0 0 1px rgba(255,255,255,.35); }
+.menubar .mk i::after { content: ""; position: absolute; left: 3px; top: 3px; width: 2px; height: 8px; background: var(--oyster); border-radius: 1px; }
 
 .win { position: absolute; background: #fff; border-radius: 12px; overflow: hidden; box-shadow: 0 30px 80px rgba(5,10,50,.45), 0 0 0 .5px rgba(0,0,0,.25); }
 .lights { display: flex; gap: 7px; }
@@ -48,76 +48,76 @@ body { font-family: var(--ui); color: var(--ink); background: var(--cobalt); -we
 .tab.on { background: #fff; color: var(--ink); box-shadow: 0 1px 2px rgba(0,0,0,.08); }
 .url { flex: 1; height: 28px; background: #fff; border-radius: 8px; font-size: 12.5px; color: var(--mute); display: flex; align-items: center; padding: 0 12px; gap: 8px; border: 1px solid #E6E4DC; }
 .url b { color: var(--ink); font-weight: 500; }
-.ext { width: 28px; height: 28px; border-radius: 8px; background: var(--pink); display: grid; place-items: center; position: relative; }
-.ext::after { content: ""; width: 3px; height: 13px; background: var(--lime); border-radius: 2px; }
-.ext .dot { position: absolute; top: -4px; right: -4px; min-width: 16px; height: 16px; border-radius: 8px; background: var(--lime); color: var(--night); font-size: 10px; font-weight: 700; display: grid; place-items: center; padding: 0 4px; opacity: 0; transform: scale(.4); transition: .3s cubic-bezier(.3,1.6,.5,1); }
+.ext { width: 28px; height: 28px; border-radius: 8px; background: var(--black); display: grid; place-items: center; position: relative; }
+.ext::after { content: ""; width: 3px; height: 13px; background: var(--oyster); border-radius: 2px; }
+.ext .dot { position: absolute; top: -4px; right: -4px; min-width: 16px; height: 16px; border-radius: 8px; background: var(--cobalt); color: #fff; font-size: 10px; font-weight: 700; display: grid; place-items: center; padding: 0 4px; opacity: 0; transform: scale(.4); transition: .3s cubic-bezier(.3,1.6,.5,1); }
 .ext .dot.on { opacity: 1; transform: none; }
 
 .page { position: absolute; top: 46px; left: 0; right: 0; bottom: 0; overflow: hidden; background: #FFFDF8; }
 .page-in { padding: 34px 64px 120px 64px; transition: transform .9s cubic-bezier(.45,0,.2,1); }
 .site { display: flex; justify-content: space-between; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--mute); border-bottom: 1px solid var(--ink); padding-bottom: 10px; margin-bottom: 26px; }
 .site b { color: var(--ink); letter-spacing: .16em; }
-.kicker { font-size: 12px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: #C2185B; margin-bottom: 10px; }
+.kicker { font-size: 12px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--cobalt); margin-bottom: 10px; }
 .page h1 { font-family: var(--serif); font-weight: 400; font-size: 50px; line-height: 1.02; letter-spacing: -.01em; margin-bottom: 14px; max-width: 600px; }
 .page .dek { font-family: var(--serif); font-style: italic; font-size: 21px; color: #444; line-height: 1.3; margin-bottom: 18px; max-width: 590px; }
 .by { font-size: 12.5px; color: var(--mute); margin-bottom: 22px; }
-.hero-img { height: 190px; border-radius: 6px; margin-bottom: 24px; position: relative; overflow: hidden; background: linear-gradient(180deg, #FFC9B5 0%, #FF9DB0 55%, #E86B93 100%); }
+.hero-img { height: 190px; border-radius: 6px; margin-bottom: 24px; position: relative; overflow: hidden; background: linear-gradient(180deg, #DCE3FA 0%, #9DB0EE 55%, #3B5FD9 100%); }
 .hero-img svg { position: absolute; inset: 0; width: 100%; height: 100%; }
 .page p { font-family: var(--ui); font-size: 15px; line-height: 1.75; color: #2A2A2A; margin-bottom: 16px; max-width: 640px; }
-.page p .hl { transition: background-size .6s ease; background-image: linear-gradient(var(--pink-l), var(--pink-l)); background-repeat: no-repeat; background-size: 0% 100%; padding: 1px 0; }
+.page p .hl { transition: background-size .6s ease; background-image: linear-gradient(var(--blue-l), var(--blue-l)); background-repeat: no-repeat; background-size: 0% 100%; padding: 1px 0; }
 .page p .hl.on { background-size: 100% 100%; }
 .page p .hl.sel { background: #B6D2FF; background-image: none; }
 .page h2 { font-family: var(--serif); font-weight: 400; font-size: 28px; margin: 26px 0 10px; }
 
 /* selection bubble */
-.bubble { position: absolute; z-index: 20; display: flex; gap: 2px; background: var(--night); border-radius: 10px; padding: 4px; box-shadow: 0 10px 24px rgba(5,10,50,.35); opacity: 0; transform: translateY(6px) scale(.96); transition: .22s cubic-bezier(.2,.8,.2,1); pointer-events: none; }
+.bubble { position: absolute; z-index: 20; display: flex; gap: 2px; background: var(--black); border-radius: 10px; padding: 4px; box-shadow: 0 10px 24px rgba(5,10,50,.35); opacity: 0; transform: translateY(6px) scale(.96); transition: .22s cubic-bezier(.2,.8,.2,1); pointer-events: none; }
 .bubble.on { opacity: 1; transform: none; }
 .bubble span { color: #fff; font-size: 12.5px; font-weight: 500; padding: 6px 10px; border-radius: 7px; display: flex; align-items: center; gap: 6px; white-space: nowrap; }
-.bubble span.p { background: var(--pink); }
-.bubble span.q { color: var(--lime); }
+.bubble span.p { background: var(--cobalt); }
+.bubble span.q { color: var(--oyster); }
 
 /* ---------- floating panel ---------- */
-.panel { position: absolute; z-index: 30; left: 590px; top: 108px; width: 330px; height: 620px; border-radius: 18px; background: rgba(12,24,92,.92); backdrop-filter: blur(20px) saturate(1.3); border: 1px solid rgba(255,255,255,.14); box-shadow: 0 30px 70px rgba(4,8,40,.55); color: #fff; overflow: hidden; display: flex; flex-direction: column; transform: translateX(40px) scale(.97); opacity: 0; transition: .55s cubic-bezier(.2,.9,.2,1); }
+.panel { position: absolute; z-index: 30; left: 590px; top: 108px; width: 330px; height: 620px; border-radius: 18px; background: rgba(11,12,16,.93); backdrop-filter: blur(20px) saturate(1.3); border: 1px solid rgba(255,255,255,.14); box-shadow: 0 30px 70px rgba(4,8,40,.55); color: #fff; overflow: hidden; display: flex; flex-direction: column; transform: translateX(40px) scale(.97); opacity: 0; transition: .55s cubic-bezier(.2,.9,.2,1); }
 .panel.on { transform: none; opacity: 1; }
 .ptop { display: flex; align-items: center; gap: 10px; padding: 14px 14px 10px; }
 .pbtn { width: 26px; height: 26px; border-radius: 8px; background: rgba(255,255,255,.1); display: grid; place-items: center; font-size: 13px; color: rgba(255,255,255,.85); }
 .slider { flex: 1; height: 4px; border-radius: 2px; background: rgba(255,255,255,.18); position: relative; margin: 0 6px; }
-.slider::after { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 46%; background: var(--lime); border-radius: 2px; }
+.slider::after { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 46%; background: var(--oyster); border-radius: 2px; }
 .slider i { position: absolute; left: 46%; top: 50%; width: 14px; height: 14px; border-radius: 50%; background: #fff; transform: translate(-50%,-50%); }
 .phead { padding: 4px 16px 12px; border-bottom: 1px solid rgba(255,255,255,.1); }
 .phead .src { font-size: 11px; color: rgba(255,255,255,.55); display: flex; gap: 6px; align-items: center; margin-bottom: 4px; }
 .phead .src i { width: 12px; height: 12px; border-radius: 3px; background: #fff; display: inline-block; }
 .phead h3 { font-family: var(--display); font-weight: 400; font-size: 26px; letter-spacing: .01em; line-height: 1; text-transform: uppercase; }
-.phead h3 em { font-family: var(--serif); font-style: italic; text-transform: none; color: var(--lime); font-size: 25px; letter-spacing: 0; }
+.phead h3 em { font-family: var(--serif); font-style: italic; text-transform: none; color: var(--oyster-d); font-size: 25px; letter-spacing: 0; }
 .pbody { flex: 1; padding: 12px 14px; display: flex; flex-direction: column; gap: 10px; overflow: hidden; }
 .clip { border-radius: 12px; padding: 11px 12px 11px 14px; font-size: 12.5px; line-height: 1.45; position: relative; animation: clipIn .5s cubic-bezier(.2,.9,.2,1) both; }
 @keyframes clipIn { from { opacity: 0; transform: translateY(14px) scale(.97); } to { opacity: 1; transform: none; } }
-.clip.quote { background: rgba(255,255,255,.07); border-left: 3px solid var(--pink); font-family: var(--serif); font-size: 15px; line-height: 1.3; color: #fff; border-radius: 4px 12px 12px 4px; }
+.clip.quote { background: rgba(255,255,255,.07); border-left: 3px solid var(--oyster); font-family: var(--serif); font-size: 15px; line-height: 1.3; color: #fff; border-radius: 4px 12px 12px 4px; }
 .clip.quote small { display: block; font-family: var(--ui); font-size: 10.5px; color: rgba(255,255,255,.5); margin-top: 6px; }
-.clip.ask { border: 1.5px solid var(--lime); background: rgba(198,225,21,.1); color: var(--lime-l); padding-left: 42px; }
-.clip.ask::before { content: "?"; position: absolute; left: 11px; top: 10px; width: 22px; height: 22px; border-radius: 50%; background: var(--lime); color: var(--night); font-weight: 700; display: grid; place-items: center; font-size: 13px; }
-.clip.think { background: var(--pink); color: #fff; font-weight: 500; border-radius: 12px 12px 12px 4px; align-self: flex-end; max-width: 88%; }
+.clip.ask { border: 1.5px solid var(--oyster); background: rgba(239,235,225,.06); color: var(--oyster); padding-left: 42px; }
+.clip.ask::before { content: "?"; position: absolute; left: 11px; top: 10px; width: 22px; height: 22px; border-radius: 50%; background: var(--oyster); color: var(--black); font-weight: 700; display: grid; place-items: center; font-size: 13px; }
+.clip.think { background: var(--cobalt); color: #fff; font-weight: 500; border-radius: 12px 12px 12px 4px; align-self: flex-end; max-width: 88%; }
 .clip.think small { display: block; font-size: 10px; opacity: .8; font-weight: 400; margin-top: 3px; }
 .clip.pic { display: flex; gap: 10px; background: rgba(255,255,255,.07); padding: 8px; }
-.clip.pic .im { width: 92px; height: 64px; border-radius: 8px; background: linear-gradient(180deg, #FFC9B5, #E86B93); flex: none; position: relative; overflow: hidden; }
+.clip.pic .im { width: 92px; height: 64px; border-radius: 8px; background: linear-gradient(180deg, #DCE3FA, #3B5FD9); flex: none; position: relative; overflow: hidden; }
 .clip.pic .im svg { position: absolute; inset: 0; }
 .clip.pic span { font-size: 11.5px; color: rgba(255,255,255,.75); }
 .pfoot { padding: 10px 12px 12px; border-top: 1px solid rgba(255,255,255,.1); }
 .compose { background: rgba(255,255,255,.08); border-radius: 12px; padding: 10px 12px; font-size: 13px; color: rgba(255,255,255,.45); display: flex; align-items: center; gap: 8px; min-height: 40px; }
-.compose.typing { color: #fff; background: rgba(255,255,255,.13); box-shadow: inset 0 0 0 1.5px var(--pink); }
-.compose .caret { width: 2px; height: 15px; background: var(--pink); animation: blink 1s steps(1) infinite; }
+.compose.typing { color: #fff; background: rgba(255,255,255,.13); box-shadow: inset 0 0 0 1.5px var(--blue-m); }
+.compose .caret { width: 2px; height: 15px; background: var(--oyster); animation: blink 1s steps(1) infinite; }
 @keyframes blink { 50% { opacity: 0; } }
 .chips { display: flex; gap: 6px; margin-top: 8px; }
 .chips span { font-size: 11px; padding: 4px 9px; border-radius: 99px; background: rgba(255,255,255,.08); color: rgba(255,255,255,.75); }
-.chips span.on { background: var(--lime); color: var(--night); font-weight: 600; }
+.chips span.on { background: var(--oyster); color: var(--black); font-weight: 600; }
 
 /* big type overlay */
 .say { position: absolute; z-index: 40; right: 22px; top: 0; bottom: 0; width: 318px; display: flex; flex-direction: column; justify-content: center; pointer-events: none; }
-.say .big { font-family: var(--display); font-size: 92px; line-height: .9; color: var(--pink); text-transform: uppercase; letter-spacing: -.005em; }
+.say .big { font-family: var(--display); font-size: 92px; line-height: .9; color: var(--oyster); text-transform: uppercase; letter-spacing: -.005em; }
 .say .big span { display: block; overflow: hidden; }
 .say .big span b { display: block; font-weight: 400; transform: translateY(105%); transition: transform .6s cubic-bezier(.2,.9,.2,1); }
 .say.on .big span b { transform: none; }
-.say .small { font-family: var(--serif); font-style: italic; font-size: 30px; line-height: 1.1; color: var(--lime); margin-top: 14px; opacity: 0; transform: translateY(10px); transition: .5s .35s; }
+.say .small { font-family: var(--serif); font-style: italic; font-size: 30px; line-height: 1.1; color: var(--oyster-d); margin-top: 14px; opacity: 0; transform: translateY(10px); transition: .5s .35s; }
 .say.on .small { opacity: 1; transform: none; }
 
 /* cursor */
@@ -133,7 +133,7 @@ body { font-family: var(--ui); color: var(--ink); background: var(--cobalt); -we
 .tgroup { display: flex; gap: 14px; }
 .tb { display: flex; flex-direction: column; align-items: center; gap: 3px; font-size: 10.5px; color: var(--mute); }
 .tb i { width: 22px; height: 18px; border-radius: 5px; background: #DCD9CF; display: block; position: relative; }
-.tb i.pk { background: var(--pink); } .tb i.lm { background: var(--lime); } .tb i.cb { background: var(--cobalt); }
+.tb i.pk { background: var(--black); } .tb i.lm { background: var(--oyster); box-shadow: inset 0 0 0 1.5px var(--black); } .tb i.cb { background: var(--cobalt); }
 .atitle { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 4px; }
 .atitle b { font-size: 12.5px; font-weight: 600; }
 .atitle .search { width: 340px; height: 22px; border-radius: 6px; background: #fff; border: 1px solid #DDDAD0; font-size: 11px; color: var(--mute); display: flex; align-items: center; justify-content: center; }
@@ -151,17 +151,17 @@ body { font-family: var(--ui); color: var(--ink); background: var(--cobalt); -we
 .edbar .sel { border: 1px solid var(--line); border-radius: 5px; padding: 2px 8px; color: var(--ink); }
 .edbar .crumb { margin-left: auto; }
 .doc { padding: 30px 56px; overflow: hidden; }
-.doc .eyebrow { font-size: 11px; font-weight: 600; letter-spacing: .12em; color: var(--pink); text-transform: uppercase; margin-bottom: 8px; }
+.doc .eyebrow { font-size: 11px; font-weight: 600; letter-spacing: .12em; color: var(--cobalt); text-transform: uppercase; margin-bottom: 8px; }
 .doc h1 { font-family: var(--display); font-weight: 400; font-size: 58px; line-height: .92; text-transform: uppercase; color: var(--cobalt); margin-bottom: 6px; }
-.doc h1 em { font-family: var(--serif); font-style: italic; text-transform: none; color: var(--pink); font-size: 60px; }
+.doc h1 em { font-family: var(--serif); font-style: italic; text-transform: none; color: var(--black); font-size: 60px; }
 .doc .meta { font-size: 12px; color: var(--mute); margin-bottom: 22px; }
-.doc blockquote { font-family: var(--serif); font-size: 21px; line-height: 1.3; padding: 2px 0 2px 16px; border-left: 3px solid var(--pink); margin: 0 0 6px; color: #1E2033; }
-.doc blockquote mark { background: var(--pink-l); color: inherit; padding: 0 2px; }
+.doc blockquote { font-family: var(--serif); font-size: 21px; line-height: 1.3; padding: 2px 0 2px 16px; border-left: 3px solid var(--cobalt); margin: 0 0 6px; color: #1E2033; }
+.doc blockquote mark { background: var(--blue-l); color: inherit; padding: 0 2px; }
 .doc .from { font-size: 11px; color: var(--mute); margin: 0 0 16px 19px; }
 .doc .mine { font-size: 14.5px; line-height: 1.6; color: #33364A; margin-bottom: 16px; }
 .doc .mine b { color: var(--cobalt); }
-.doc .q { display: inline-flex; gap: 8px; align-items: center; background: var(--lime-l); border: 1.5px solid var(--lime); border-radius: 10px; padding: 7px 12px; font-size: 13.5px; font-weight: 500; color: #3E4708; margin-bottom: 18px; }
-.doc .q::before { content: "?"; width: 18px; height: 18px; border-radius: 50%; background: var(--lime); color: var(--night); display: grid; place-items: center; font-weight: 700; font-size: 11px; }
+.doc .q { display: inline-flex; gap: 8px; align-items: center; background: var(--oyster); border: 1.5px solid var(--black); border-radius: 10px; padding: 7px 12px; font-size: 13.5px; font-weight: 500; color: var(--black); margin-bottom: 18px; }
+.doc .q::before { content: "?"; width: 18px; height: 18px; border-radius: 50%; background: var(--black); color: var(--oyster); display: grid; place-items: center; font-weight: 700; font-size: 11px; }
 .insp { background: #F1EFE9; border-left: 1px solid #DDDAD0; padding: 12px; overflow: hidden; display: flex; flex-direction: column; gap: 12px; font-size: 12px; }
 .ibar { display: flex; gap: 10px; justify-content: flex-end; }
 .ibar i { width: 18px; height: 18px; border-radius: 5px; background: #D9D6CC; display: block; }
@@ -172,19 +172,19 @@ body { font-family: var(--ui); color: var(--ink); background: var(--cobalt); -we
 .card.syn { background: #E3E9FF; border-color: #C7D2FA; }
 .card.syn h4 { background: var(--cobalt); color: #fff; }
 .card.syn .c b { display: block; font-size: 13px; margin-bottom: 4px; color: var(--cobalt-d); }
-.card.notes { background: var(--lime-l); border-color: #DCE88F; flex: 1; }
-.card.notes h4 { background: var(--lime); color: var(--night); }
-.card.notes .c p { padding-bottom: 8px; margin-bottom: 8px; border-bottom: 1px dashed #CBD67A; }
+.card.notes { background: #F6F3EC; border-color: #DDD8CC; flex: 1; }
+.card.notes h4 { background: var(--black); color: var(--oyster); }
+.card.notes .c p { padding-bottom: 8px; margin-bottom: 8px; border-bottom: 1px dashed #CFC9BB; }
 .card.notes .c p:last-child { border: 0; }
 .card.srcs { background: #fff; }
-.card.srcs h4 { background: var(--pink); color: #fff; }
+.card.srcs h4 { background: var(--oyster-d); color: var(--black); }
 .card.srcs .c div { display: flex; gap: 8px; align-items: center; padding: 3px 0; }
 
 /* ---------- title / end cards ---------- */
 .title { background: var(--cobalt); color: #fff; display: none; place-items: center; text-align: center; }
 .title.on { display: grid; }
-.title .t1 { font-family: var(--display); font-size: 230px; line-height: .85; color: var(--pink); letter-spacing: -.01em; text-transform: uppercase; }
-.title .t2 { font-family: var(--serif); font-style: italic; font-size: 54px; color: var(--lime); margin-top: 6px; }
+.title .t1 { font-family: var(--display); font-size: 230px; line-height: .85; color: var(--oyster); letter-spacing: -.01em; text-transform: uppercase; }
+.title .t2 { font-family: var(--serif); font-style: italic; font-size: 54px; color: var(--oyster-d); margin-top: 6px; }
 .title .t3 { font-size: 15px; letter-spacing: .2em; text-transform: uppercase; margin-top: 26px; opacity: .7; }
 .title .word { display: inline-block; overflow: hidden; vertical-align: top; }
 .title .word b { display: inline-block; font-weight: 400; transform: translateY(100%); transition: transform .7s cubic-bezier(.2,.9,.2,1); }
@@ -196,15 +196,15 @@ body { font-family: var(--ui); color: var(--ink); background: var(--cobalt); -we
 .static .title .t3 { opacity: .7; }
 
 /* ---------- brand sheet ---------- */
-.brand { background: var(--cobalt); color: var(--pink); padding: 56px 64px; }
+.brand { background: var(--cobalt); color: var(--oyster); padding: 56px 64px; }
 .brand h1 { font-family: var(--display); font-weight: 400; font-size: 150px; line-height: .86; text-transform: uppercase; letter-spacing: -.01em; }
 .brand .rows { display: grid; grid-template-columns: 1fr 300px; gap: 10px 40px; margin-top: 44px; align-items: center; }
 .brand .lbl { display: flex; gap: 60px; font-size: 15px; }
-.brand .lbl div span { display: block; color: var(--pink); }
-.brand .lbl div b { display: block; color: var(--lime); font-size: 21px; font-weight: 600; margin-top: 2px; }
+.brand .lbl div span { display: block; color: rgba(239,235,225,.6); }
+.brand .lbl div b { display: block; color: var(--oyster); font-size: 21px; font-weight: 600; margin-top: 2px; }
 .brand .spec { font-size: 38px; line-height: 1.05; margin: 14px 0 24px; word-break: break-all; }
-.brand .aa { font-size: 210px; line-height: .9; color: var(--lime); text-align: center; }
-.sw { display: grid; grid-template-columns: repeat(4,1fr); gap: 16px; margin-top: 46px; }
+.brand .aa { font-size: 210px; line-height: .9; color: var(--black); text-align: center; }
+.sw { display: grid; grid-template-columns: repeat(3,1fr); gap: 16px; margin-top: 46px; }
 .sw div { height: 190px; border-radius: 18px; padding: 16px; display: flex; flex-direction: column; justify-content: flex-end; font-size: 14px; font-weight: 500; }
 .sw div b { font-family: var(--display); font-weight: 400; font-size: 34px; text-transform: uppercase; line-height: 1; margin-bottom: 4px; }
 .brand .f1 { font-family: var(--display); }
@@ -240,7 +240,7 @@ body { font-family: var(--ui); color: var(--ink); background: var(--cobalt); -we
       <h1>The pink is borrowed</h1>
       <div class="dek">Flamingos aren’t born pink. They spend their whole lives eating their colour, one shrimp at a time.</div>
       <div class="by">By Noor Haider · 7 min read</div>
-      <div class="hero-img"><svg viewBox="0 0 680 190" preserveAspectRatio="xMidYMid slice"><rect y="128" width="680" height="62" fill="#F07BA0" opacity=".55"/><g fill="none" stroke="#B0275A" stroke-width="4" stroke-linecap="round"><path d="M190 140 L190 180 M205 140 L214 180"/><path d="M430 135 L430 182 M440 135 L452 160 L432 170"/></g><g fill="#FF5C8E"><ellipse cx="200" cy="118" rx="34" ry="22"/><ellipse cx="438" cy="114" rx="32" ry="21"/></g><g fill="none" stroke="#FF5C8E" stroke-width="9" stroke-linecap="round"><path d="M178 108 C150 80 168 46 192 56 C206 62 200 76 190 74"/><path d="M460 104 C490 74 470 38 448 50 C436 57 444 70 452 68"/></g><g fill="#2A1B2E"><path d="M184 70 l-8 10 l10 -3z"/><path d="M455 64 l9 9 l-10 -2z"/></g><circle cx="560" cy="44" r="22" fill="#FFE6D6" opacity=".8"/></svg></div>
+      <div class="hero-img"><svg viewBox="0 0 680 190" preserveAspectRatio="xMidYMid slice"><rect y="128" width="680" height="62" fill="#1736A0" opacity=".45"/><g fill="none" stroke="#0B0C10" stroke-width="4" stroke-linecap="round"><path d="M190 140 L190 180 M205 140 L214 180"/><path d="M430 135 L430 182 M440 135 L452 160 L432 170"/></g><g fill="#EFEBE1"><ellipse cx="200" cy="118" rx="34" ry="22"/><ellipse cx="438" cy="114" rx="32" ry="21"/></g><g fill="none" stroke="#EFEBE1" stroke-width="9" stroke-linecap="round"><path d="M178 108 C150 80 168 46 192 56 C206 62 200 76 190 74"/><path d="M460 104 C490 74 470 38 448 50 C436 57 444 70 452 68"/></g><g fill="#2A1B2E"><path d="M184 70 l-8 10 l10 -3z"/><path d="M455 64 l9 9 l-10 -2z"/></g><circle cx="560" cy="44" r="22" fill="#FFFFFF" opacity=".8"/></svg></div>
       <p>Every flamingo hatches in a coat of soft grey down. <span class="hl" id="hl1">The famous pink arrives later, and only if the bird eats the right food: brine shrimp and blue-green algae packed with carotenoid pigments.</span></p>
       <p>Those pigments are the same family that turns carrots orange and tomatoes red. Enzymes in the flamingo’s liver break them down and send the colour out to the skin, the legs and every new feather.</p>
       <h2>A diet you can see</h2>
@@ -260,7 +260,7 @@ body { font-family: var(--ui); color: var(--ink); background: var(--cobalt); -we
 
   <div class="say" id="say"><div class="big" id="sayBig"></div><div class="small" id="saySmall"></div></div>
 
-  <div class="dock"><i style="background:#4A90E2"></i><i style="background:#fff"></i><i style="background:#1DB954"></i><i style="background:#5865F2"></i><i style="background:var(--pink)"></i><i style="background:#F4C430"></i><i style="background:#E8E6E1"></i></div>
+  <div class="dock"><i style="background:#fff"></i><i style="background:var(--oyster)"></i><i style="background:#3B5FD9"></i><i style="background:var(--black)"></i><i style="background:var(--oyster-d)"></i><i style="background:#0D2170"></i><i style="background:#E8E6E1"></i></div>
 </section>
 
 <!-- ============ APP ============ -->
@@ -275,8 +275,8 @@ body { font-family: var(--ui); color: var(--ink); background: var(--cobalt); -we
     </div>
     <div class="abody">
       <div class="binder">
-        <div class="it"><span class="ic" style="background:var(--pink)"></span>Inbox<span class="n">12</span></div>
-        <div class="it"><span class="ic" style="background:var(--lime)"></span>Open questions<span class="n">5</span></div>
+        <div class="it"><span class="ic" style="background:var(--black)"></span>Inbox<span class="n">12</span></div>
+        <div class="it"><span class="ic" style="background:var(--cobalt)"></span>Open questions<span class="n">5</span></div>
         <div class="grp">Rabbit holes</div>
         <div class="it on"><span class="ic" style="background:#fff"></span>Flamingos, why pink?<span class="n">6</span></div>
         <div class="it sub">The pink is borrowed</div>
@@ -310,11 +310,11 @@ body { font-family: var(--ui); color: var(--ink); background: var(--cobalt); -we
         <div class="ibar"><i class="on"></i><i></i><i></i><i></i></div>
         <div class="card syn"><h4>Synopsis <span>✦</span></h4><div class="c"><b>Flamingos, why pink?</b>Pink comes from carotenoids in shrimp and algae. Stop the diet and the colour fades by the next moult. Brighter birds pair up first.</div></div>
         <div class="card notes"><h4>Scribbles</h4><div class="c"><p>Carotenoids = same pigments as carrots &amp; tomatoes.</p><p>Flock name: a <b>flamboyance</b>. Best word I’ve learned this month.</p><p>Look up: do other pink animals work the same way? (salmon?)</p></div></div>
-        <div class="card srcs"><h4>Sources</h4><div class="c"><div><span class="ic" style="background:var(--pink)"></span>fieldnotes.org</div><div><span class="ic" style="background:#ccc"></span>wikipedia.org</div><div><span class="ic" style="background:var(--lime)"></span>zoo-diet.pdf</div></div></div>
+        <div class="card srcs"><h4>Sources</h4><div class="c"><div><span class="ic" style="background:var(--black)"></span>fieldnotes.org</div><div><span class="ic" style="background:#ccc"></span>wikipedia.org</div><div><span class="ic" style="background:var(--cobalt)"></span>zoo-diet.pdf</div></div></div>
       </div>
     </div>
   </div>
-  <div class="dock"><i style="background:#4A90E2"></i><i style="background:#fff"></i><i style="background:#1DB954"></i><i style="background:#5865F2"></i><i style="background:var(--pink)"></i><i style="background:#F4C430"></i><i style="background:#E8E6E1"></i></div>
+  <div class="dock"><i style="background:#fff"></i><i style="background:var(--oyster)"></i><i style="background:#3B5FD9"></i><i style="background:var(--black)"></i><i style="background:var(--oyster-d)"></i><i style="background:#0D2170"></i><i style="background:#E8E6E1"></i></div>
 </section>
 
 <!-- ============ BRAND ============ -->
@@ -338,10 +338,9 @@ body { font-family: var(--ui); color: var(--ink); background: var(--cobalt); -we
     <div class="aa f3">Aa</div>
   </div>
   <div class="sw">
-    <div style="background:var(--pink);color:var(--night)"><b>Pink</b>#FF4F8B · catch</div>
-    <div style="background:var(--lime);color:var(--night)"><b>Lime</b>#C6E115 · ask</div>
-    <div style="background:var(--night);color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.2)"><b>Night</b>#0A1450 · panel</div>
-    <div style="background:var(--paper);color:var(--cobalt)"><b>Paper</b>#FBFAF6 · notes</div>
+    <div style="background:var(--oyster);color:var(--black)"><b>Oyster white</b>#EFEBE1 · paper</div>
+    <div style="background:var(--cobalt);color:var(--oyster);box-shadow:inset 0 0 0 2px rgba(255,255,255,.35)"><b>Blue</b>#1736A0 · brand</div>
+    <div style="background:var(--black);color:var(--oyster)"><b>Black</b>#0B0C10 · ink</div>
   </div>
 </section>
 
@@ -349,7 +348,7 @@ body { font-family: var(--ui); color: var(--ink); background: var(--cobalt); -we
 
 <script>
 const $ = (s) => document.querySelector(s);
-const PIC = '<svg viewBox="0 0 92 64" width="92" height="64"><rect y="44" width="92" height="20" fill="#F07BA0" opacity=".6"/><ellipse cx="46" cy="38" rx="14" ry="9" fill="#FF5C8E"/><path d="M38 34 C26 22 34 8 44 12 C50 15 47 21 43 20" fill="none" stroke="#FF5C8E" stroke-width="4" stroke-linecap="round"/><path d="M46 46 L46 62 M52 46 L56 62" stroke="#B0275A" stroke-width="2"/></svg>';
+const PIC = '<svg viewBox="0 0 92 64" width="92" height="64"><rect y="44" width="92" height="20" fill="#1736A0" opacity=".5"/><ellipse cx="46" cy="38" rx="14" ry="9" fill="#EFEBE1"/><path d="M38 34 C26 22 34 8 44 12 C50 15 47 21 43 20" fill="none" stroke="#EFEBE1" stroke-width="4" stroke-linecap="round"/><path d="M46 46 L46 62 M52 46 L56 62" stroke="#0B0C10" stroke-width="2"/></svg>';
 function show(v) { document.querySelectorAll('.view').forEach(e => e.classList.toggle('on', e.id === 'v-' + v)); const c = $('#cur'); c.style.display = (v === 'brand' || v === 'title') ? 'none' : 'block'; if (v === 'title') requestAnimationFrame(() => requestAnimationFrame(() => $('#v-title').classList.add('go'))); }
 function route() { const h = (location.hash || '#browse').slice(1).split('/'); show(h[0] || 'browse'); if (h[1] === 'full') fillPanel(); }
 let clipCount = 0;
@@ -359,7 +358,7 @@ function say(lines, small) { const s = $('#say'); if (!lines) { s.classList.remo
 function fillPanel() {
   panel(true);
   addClip('quote', 'The famous pink arrives later, and only if the bird eats the right food…', 'fieldnotes.org · highlight');
-  addClip('think', 'so the colour is basically a receipt for lunch 🦐', 'my thought · 10:25');
+  addClip('think', 'so the colour is basically a receipt for lunch', 'my thought · 10:25');
   addClip('ask', 'Is that why some zoo flamingos look so pale?');
   addClip('pic', '<div class="im">' + PIC + '</div><span>Saved image · hero shot<br><b style="color:#fff">“two in the shallows”</b></span>');
   addClip('quote', 'A flamingo that stops eating carotenoids slowly fades…', 'fieldnotes.org · highlight');
