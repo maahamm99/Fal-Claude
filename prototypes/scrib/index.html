@@ -213,6 +213,72 @@ body { font-family: var(--ui); color: var(--ink); background: var(--cobalt); -we
 .brand .f1 { font-family: var(--display); }
 .brand .f2 { font-family: var(--serif); font-weight: 700; letter-spacing: -.03em; }
 .brand .f3 { font-family: var(--ui); font-weight: 600; letter-spacing: -.02em; }
+
+/* ---------- story (demo) ---------- */
+.cur svg { width: 22px; height: 22px; display: block; transition: transform .12s; }
+.cur.down svg { transform: scale(.82); }
+.ghost { position: absolute; left: 14px; top: 18px; width: 230px; padding: 10px 12px; background: #fff; border-radius: 10px; box-shadow: 0 14px 34px rgba(0,0,0,.32); font-size: 12px; line-height: 1.45; color: #222; transform: rotate(-3deg) scale(.9); opacity: 0; transition: opacity .18s, transform .18s; pointer-events: none; }
+.ghost.on { opacity: .95; transform: rotate(-3deg) scale(1); }
+.ghost.img { width: 150px; padding: 6px; }
+.ghost.img svg { border-radius: 6px; display: block; width: 138px; height: 86px; }
+.st-saf { left: 24px; top: 40px; width: 1232px; height: 656px; transition: width .75s cubic-bezier(.65,0,.2,1); z-index: 10; }
+.st-saf .page-in { padding: 30px 0 140px; }
+.st-col { width: 640px; margin: 0 auto; }
+.st-saf .page { transition: none; }
+.pg { display: none; } .pg.on { display: block; }
+.w.sel { background: #B4CCFF; }
+.w.saved { background: var(--blue-l); transition: background .5s; }
+.wk .wkhead { display: flex; align-items: center; gap: 10px; font-size: 13px; color: var(--mute); border-bottom: 1px solid #ddd; padding-bottom: 10px; margin-bottom: 20px; }
+.wk .wkhead b { color: var(--ink); font-size: 16px; letter-spacing: -.02em; }
+.wk h1 { font-family: var(--serif); font-weight: 700; font-size: 36px; letter-spacing: -.03em; border-bottom: 1px solid #ddd; padding-bottom: 6px; margin-bottom: 4px; }
+.wk .from2 { font-size: 12.5px; color: var(--mute); margin-bottom: 18px; }
+.wk .box { float: right; width: 250px; margin: 0 0 14px 22px; border: 1px solid #ddd; background: #F8F8F6; padding: 8px; font-size: 12px; color: #444; }
+.wk .box .imgw { height: 156px; border-radius: 4px; overflow: hidden; }
+.wk .box .cap2 { padding: 8px 2px 2px; line-height: 1.4; }
+.wk p { font-family: var(--ui); font-size: 15px; line-height: 1.75; color: #2A2A2A; margin-bottom: 14px; }
+.st-scrib { position: absolute; left: 820px; top: 40px; width: 436px; height: 656px; border-radius: 12px; background: #0E0F14; color: #fff; box-shadow: 0 30px 80px rgba(5,10,50,.5), 0 0 0 .5px rgba(255,255,255,.14); display: flex; flex-direction: column; overflow: hidden; opacity: 0; transform: translateX(46px) scale(.97); transition: opacity .6s cubic-bezier(.2,.9,.2,1), transform .6s cubic-bezier(.2,.9,.2,1); z-index: 30; }
+.st-scrib.on { opacity: 1; transform: none; }
+.st-tbar { height: 38px; flex: none; display: flex; align-items: center; gap: 10px; padding: 0 14px; border-bottom: 1px solid rgba(255,255,255,.08); font-size: 12.5px; }
+.st-tbar b { flex: 1; text-align: center; font-weight: 600; color: rgba(255,255,255,.85); margin-right: 52px; }
+.st-scrib .phead h3 { transition: opacity .4s; }
+.st-scrib .pbody { position: relative; transition: background .2s; border-radius: 14px; margin: 0 6px; }
+.st-scrib .pbody.drop { background: rgba(59,95,217,.22); box-shadow: inset 0 0 0 2px var(--oyster); }
+.st-droplab { position: absolute; left: 50%; bottom: 16px; transform: translateX(-50%) translateY(8px); background: var(--oyster); color: var(--black); font-size: 12.5px; font-weight: 700; padding: 7px 14px; border-radius: 99px; opacity: 0; transition: .2s; white-space: nowrap; }
+.pbody.drop .st-droplab { opacity: 1; transform: translateX(-50%); }
+.st-empty { flex: 1; border: 1.5px dashed rgba(239,235,225,.28); border-radius: 14px; display: grid; place-items: center; text-align: center; color: rgba(239,235,225,.62); font-size: 13.5px; line-height: 1.5; padding: 20px; }
+.st-empty b { display: block; font-family: var(--display); font-weight: 400; font-size: 34px; line-height: 1; color: var(--oyster); text-transform: uppercase; margin-bottom: 8px; }
+.st-toast { position: absolute; left: 50%; bottom: 128px; transform: translate(-50%, 10px); background: var(--oyster); color: var(--black); font-size: 12.5px; font-weight: 600; padding: 8px 14px; border-radius: 10px; box-shadow: 0 10px 24px rgba(0,0,0,.35); opacity: 0; transition: .3s; white-space: nowrap; z-index: 3; }
+.st-toast.on { opacity: 1; transform: translate(-50%, 0); }
+.chips span.mode { cursor: default; }
+.st-keys { position: absolute; left: 0; right: 0; top: 280px; z-index: 60; display: flex; flex-direction: column; align-items: center; gap: 14px; opacity: 0; transform: scale(.94); transition: .3s; pointer-events: none; }
+.st-keys.on { opacity: 1; transform: none; }
+.st-keys .row { display: flex; gap: 12px; padding: 18px 22px; background: rgba(11,12,16,.72); backdrop-filter: blur(14px); border-radius: 24px; }
+.st-keys .k { width: 78px; height: 78px; border-radius: 16px; background: var(--oyster); color: var(--black); font-family: var(--serif); font-weight: 700; font-size: 32px; display: grid; place-items: center; box-shadow: 0 6px 0 #B9B2A2; transition: transform .1s, box-shadow .1s; }
+.st-keys .k.dn { transform: translateY(5px); box-shadow: 0 1px 0 #B9B2A2; }
+.st-keys .lab { color: var(--oyster); font-weight: 700; font-size: 15px; background: rgba(11,12,16,.72); padding: 6px 14px; border-radius: 99px; }
+.st-menu { position: absolute; top: 28px; right: 120px; width: 250px; z-index: 70; background: rgba(20,22,30,.92); backdrop-filter: blur(20px); border-radius: 10px; padding: 6px; color: #fff; font-size: 13px; box-shadow: 0 18px 40px rgba(0,0,0,.45), 0 0 0 .5px rgba(255,255,255,.15); opacity: 0; transform: translateY(-4px); transition: .18s; pointer-events: none; }
+.st-menu.on { opacity: 1; transform: none; }
+.st-menu div { display: flex; justify-content: space-between; padding: 6px 10px; border-radius: 6px; }
+.st-menu div span { opacity: .55; }
+.st-menu div.hi { background: var(--cobalt); }
+.st-menu hr { border: 0; border-top: 1px solid rgba(255,255,255,.12); margin: 5px 4px; }
+.menubar .mk.act { background: rgba(255,255,255,.22); border-radius: 5px; padding: 0 6px; margin: 0 -6px; }
+.st-cap { position: absolute; left: 28px; right: 28px; bottom: 16px; height: 80px; display: flex; align-items: center; gap: 18px; z-index: 120; color: var(--oyster); opacity: 0; transition: opacity .4s; pointer-events: none; }
+.st-cap.on { opacity: 1; }
+.st-cap .n { font-family: var(--display); font-size: 56px; line-height: 1; min-width: 64px; }
+.st-cap .tx { transition: opacity .3s, transform .3s; }
+.st-cap .tx.out { opacity: 0; transform: translateY(8px); }
+.st-cap .t { font-family: var(--serif); font-weight: 700; font-size: 23px; letter-spacing: -.02em; }
+.st-cap .s { font-size: 14.5px; opacity: .78; margin-top: 2px; }
+.st-cap .dots { margin-left: auto; display: flex; gap: 6px; }
+.st-cap .dots i { width: 26px; height: 4px; border-radius: 2px; background: rgba(239,235,225,.25); transition: background .3s; }
+.st-cap .dots i.on { background: var(--oyster); }
+.storymode .appwin { top: 40px; height: 656px; transform: translateX(-50%); transform-origin: 85% 0; }
+.storymode .appwin.libin { animation: libIn .6s cubic-bezier(.2,.9,.2,1) both; }
+@keyframes libIn { from { opacity: 0; transform: translateX(-50%) scale(.9); } to { opacity: 1; transform: translateX(-50%); } }
+.storymode .dock { display: none; }
+.doc figure { margin: 0 0 6px; width: 260px; height: 150px; border-radius: 8px; overflow: hidden; }
+.doc figcaption { font-size: 11px; color: var(--mute); margin-bottom: 16px; }
 </style>
 </head>
 <body>
@@ -266,6 +332,53 @@ body { font-family: var(--ui); color: var(--ink); background: var(--cobalt); -we
   <div class="dock"><i style="background:#fff"></i><i style="background:var(--oyster)"></i><i style="background:#3B5FD9"></i><i style="background:var(--black)"></i><i style="background:var(--oyster-d)"></i><i style="background:#0D2170"></i><i style="background:#E8E6E1"></i></div>
 </section>
 
+<!-- ============ STORY (demo) ============ -->
+<section class="view desk" id="v-story">
+  <div class="menubar"><b></b><b id="st-app">Safari</b><span>File</span><span>Edit</span><span>View</span><span>History</span><span>Bookmarks</span><div class="r"><span class="mk" id="st-mk"><i></i>Scrib</span><span>Tue 1 Dec</span><span>10:24</span></div></div>
+  <div class="st-menu" id="st-menu"><div>Quick capture<span>⌘⇧S</span></div><div>New rabbit hole<span>⌘N</span></div><hr><div id="st-openlib">Open library<span>⌘L</span></div><div>Settings…<span>⌘,</span></div></div>
+
+  <div class="win st-saf" id="st-saf">
+    <div class="bchrome">
+      <div class="lights"><i></i><i></i><i></i></div>
+      <div class="tabs"><div class="tab on" id="st-t1">The pink is borrowed</div><div class="tab" id="st-t2">Carotenoid · Openpedia</div></div>
+      <div class="url" id="st-url">🔒 <b>fieldnotes.org</b>/birds/the-pink-is-borrowed</div>
+    </div>
+    <div class="page"><div class="page-in" id="st-pagein">
+      <div class="pg on" id="st-pg1"><div class="st-col">
+        <div class="site"><span>Nature · Birds</span><b>FIELD NOTES</b><span>Issue 42</span></div>
+        <div class="kicker">Long read</div>
+        <h1>The pink is borrowed</h1>
+        <div class="dek">Flamingos aren’t born pink. They spend their whole lives eating their colour, one shrimp at a time.</div>
+        <div class="by">By Noor Haider · 7 min read</div>
+        <div class="hero-img"><svg viewBox="0 0 680 190" preserveAspectRatio="xMidYMid slice"><rect y="128" width="680" height="62" fill="#1736A0" opacity=".45"/><g fill="none" stroke="#0B0C10" stroke-width="4" stroke-linecap="round"><path d="M190 140 L190 180 M205 140 L214 180"/><path d="M430 135 L430 182 M440 135 L452 160 L432 170"/></g><g fill="#EFEBE1"><ellipse cx="200" cy="118" rx="34" ry="22"/><ellipse cx="438" cy="114" rx="32" ry="21"/></g><g fill="none" stroke="#EFEBE1" stroke-width="9" stroke-linecap="round"><path d="M178 108 C150 80 168 46 192 56 C206 62 200 76 190 74"/><path d="M460 104 C490 74 470 38 448 50 C436 57 444 70 452 68"/></g><g fill="#2A1B2E"><path d="M184 70 l-8 10 l10 -3z"/><path d="M455 64 l9 9 l-10 -2z"/></g><circle cx="560" cy="44" r="22" fill="#FFFFFF" opacity=".8"/></svg></div>
+        <p>Every flamingo hatches in a coat of soft grey down. <span id="st-hl">The famous pink arrives later, and only if the bird eats the right food: brine shrimp and blue-green algae packed with carotenoid pigments.</span></p>
+        <p>Those pigments are the same family that turns carrots orange and tomatoes red. Enzymes in the flamingo’s liver break them down and send the colour out to the skin, the legs and every new feather.</p>
+        <h2>A diet you can see</h2>
+        <p>A flamingo that stops eating carotenoids slowly fades, one moult at a time, back towards white. Zoos learned this the hard way, and now add pigment to the feed so their flocks stay bright.</p>
+      </div></div>
+      <div class="pg wk" id="st-pg2"><div class="st-col">
+        <div class="wkhead"><b>Openpedia</b> · the open encyclopedia</div>
+        <h1>Carotenoid</h1>
+        <div class="from2">From Openpedia</div>
+        <div class="box"><div class="imgw" id="st-img"><svg viewBox="0 0 240 150" width="100%" height="100%" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="dg1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#DCE3FA"/><stop offset="1" stop-color="#3B5FD9"/></linearGradient></defs><rect width="240" height="150" fill="url(#dg1)"/><g fill="#0B0C10"><circle cx="34" cy="96" r="6"/><circle cx="46" cy="86" r="4"/><circle cx="26" cy="82" r="3.5"/><circle cx="44" cy="102" r="3"/></g><path d="M62 92 h18 m-6 -5 l6 5 l-6 5" stroke="#EFEBE1" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M96 100 C96 80 128 76 132 92 C122 88 108 92 106 104 Z" fill="#EFEBE1"/><path d="M98 100 l-6 8 M104 103 l-3 9" stroke="#EFEBE1" stroke-width="2"/><path d="M142 92 h18 m-6 -5 l6 5 l-6 5" stroke="#EFEBE1" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="196" cy="88" rx="17" ry="11" fill="#EFEBE1"/><path d="M184 84 C170 66 178 46 192 52 C200 56 196 64 190 63" fill="none" stroke="#EFEBE1" stroke-width="5" stroke-linecap="round"/><path d="M193 98 L193 128 M200 98 L206 128" stroke="#0B0C10" stroke-width="2.5"/><text x="120" y="138" text-anchor="middle" font-family="Manrope" font-weight="700" font-size="11" fill="#0B0C10">algae → shrimp → flamingo</text></svg></div><div class="cap2">How flamingos get their colour: pigment moves up the food chain.</div></div>
+        <p><b>Carotenoids</b> are yellow, orange and red pigments made by plants, algae and some bacteria. Animals can’t make them, so they get them from what they eat.</p>
+        <p>In flamingos, carotenoids from algae and brine shrimp are broken down in the liver and laid into growing feathers. Salmon and shrimp get their colour the same way.</p>
+        <p>In lobsters the pigment is bound to a protein that makes the shell look dark blue-grey. Cooking breaks that bond, and the red shows through.</p>
+      </div></div>
+    </div></div>
+  </div>
+
+  <div class="st-scrib" id="st-scrib">
+    <div class="st-tbar"><div class="lights"><i></i><i></i><i></i></div><b>Scrib</b></div>
+    <div class="phead"><div class="src" id="st-src"><i></i>New rabbit hole</div><h3 id="st-h3" style="opacity:.35">Untitled</h3></div>
+    <div class="pbody" id="st-pbody"><div class="st-empty" id="st-empty"><div><b>Drop anything</b>Text, images and links.<br>Scrib keeps where they came from.</div></div><div class="st-droplab">Drop to save</div></div>
+    <div class="st-toast" id="st-toast"></div>
+    <div class="pfoot"><div class="compose" id="st-compose">Jot a thought… <span style="margin-left:auto;font-size:11px">return to save</span></div><div class="chips"><span class="mode on" id="st-mnote">✎ Note</span><span class="mode" id="st-mq">? Question</span><span>#birds</span></div></div>
+  </div>
+
+  <div class="st-keys" id="st-keys"><div class="row"><div class="k">⌘</div><div class="k">⇧</div><div class="k">S</div></div><div class="lab">Quick capture</div></div>
+</section>
+
 <!-- ============ APP ============ -->
 <section class="view desk" id="v-app">
   <div class="menubar"><b></b><b>Scrib</b><span>File</span><span>Edit</span><span>Collection</span><span>View</span><span>Window</span><div class="r"><span class="mk"><i></i>Scrib</span><span>Tue 1 Dec</span><span>10:31</span></div></div>
@@ -281,17 +394,17 @@ body { font-family: var(--ui); color: var(--ink); background: var(--cobalt); -we
         <div class="it"><span class="ic" style="background:var(--black)"></span>Inbox<span class="n">12</span></div>
         <div class="it"><span class="ic" style="background:var(--cobalt)"></span>Open questions<span class="n">5</span></div>
         <div class="grp">Rabbit holes</div>
-        <div class="it on"><span class="ic" style="background:#fff"></span>Flamingos, why pink?<span class="n">6</span></div>
+        <div class="it on"><span class="ic" style="background:#fff"></span>Flamingos, why pink?<span class="n">4</span></div>
         <div class="it sub">The pink is borrowed</div>
-        <div class="it sub">Carotenoids — Wikipedia</div>
-        <div class="it sub">Zoo diet notes (PDF)</div>
+        <div class="it sub">Carotenoid · Openpedia</div>
+        
         <div class="it"><span class="ic" style="background:#9AA6D6"></span>Do octopuses dream?<span class="n">9</span></div>
         <div class="it"><span class="ic" style="background:#9AA6D6"></span>Why Helvetica won<span class="n">14</span></div>
         <div class="it"><span class="ic" style="background:#9AA6D6"></span>Karachi’s tram, 1885<span class="n">4</span></div>
         <div class="it"><span class="ic" style="background:#9AA6D6"></span>Sourdough maths<span class="n">7</span></div>
         <div class="grp">Sources</div>
         <div class="it"><span class="ic" style="background:#E8E6E1"></span>fieldnotes.org<span class="n">3</span></div>
-        <div class="it"><span class="ic" style="background:#E8E6E1"></span>wikipedia.org<span class="n">8</span></div>
+        <div class="it"><span class="ic" style="background:#E8E6E1"></span>openpedia.org<span class="n">8</span></div>
         <div class="it"><span class="ic" style="background:#E8E6E1"></span>youtube.com<span class="n">2</span></div>
         <div class="grp">Trash</div>
       </div>
@@ -300,20 +413,20 @@ body { font-family: var(--ui); color: var(--ink); background: var(--cobalt); -we
         <div class="doc">
           <div class="eyebrow">Rabbit hole · started Tue 10:24</div>
           <h1>Flamingos, <em>why pink?</em></h1>
-          <div class="meta">6 notes · 3 sources · 1 open question</div>
+          <div class="meta">4 notes · 2 sources · 1 open question</div>
           <blockquote>The famous pink arrives later, and only if the bird eats the right food: <mark>brine shrimp and blue-green algae</mark> packed with carotenoid pigments.</blockquote>
-          <div class="from">fieldnotes.org · The pink is borrowed</div>
-          <div class="mine">So the colour is <b>basically a receipt</b> for what they’ve been eating. Wild.</div>
-          <div class="q">Is that why some zoo flamingos look so pale?</div>
-          <blockquote>A flamingo that stops eating carotenoids slowly fades, one moult at a time, back towards white.</blockquote>
-          <div class="from">fieldnotes.org · The pink is borrowed</div>
+          <div class="from">fieldnotes.org · The pink is borrowed · 10:24</div>
+          <div class="mine">So the colour is <b>basically a receipt</b> for lunch.</div>
+          <figure><svg viewBox="0 0 240 150" width="100%" height="100%" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="dg2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#DCE3FA"/><stop offset="1" stop-color="#3B5FD9"/></linearGradient></defs><rect width="240" height="150" fill="url(#dg2)"/><g fill="#0B0C10"><circle cx="34" cy="96" r="6"/><circle cx="46" cy="86" r="4"/><circle cx="26" cy="82" r="3.5"/><circle cx="44" cy="102" r="3"/></g><path d="M62 92 h18 m-6 -5 l6 5 l-6 5" stroke="#EFEBE1" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M96 100 C96 80 128 76 132 92 C122 88 108 92 106 104 Z" fill="#EFEBE1"/><path d="M98 100 l-6 8 M104 103 l-3 9" stroke="#EFEBE1" stroke-width="2"/><path d="M142 92 h18 m-6 -5 l6 5 l-6 5" stroke="#EFEBE1" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="196" cy="88" rx="17" ry="11" fill="#EFEBE1"/><path d="M184 84 C170 66 178 46 192 52 C200 56 196 64 190 63" fill="none" stroke="#EFEBE1" stroke-width="5" stroke-linecap="round"/><path d="M193 98 L193 128 M200 98 L206 128" stroke="#0B0C10" stroke-width="2.5"/><text x="120" y="138" text-anchor="middle" font-family="Manrope" font-weight="700" font-size="11" fill="#0B0C10">algae → shrimp → flamingo</text></svg></figure>
+          <figcaption>Saved image · openpedia.org · Carotenoid</figcaption>
+          <div class="q">Why do lobsters only turn red when cooked?</div>
         </div>
       </div>
       <div class="insp">
         <div class="ibar"><i class="on"></i><i></i><i></i><i></i></div>
         <div class="card syn"><h4>Synopsis <span>✦</span></h4><div class="c"><b>Flamingos, why pink?</b>Pink comes from carotenoids in shrimp and algae. Stop the diet and the colour fades by the next moult. Brighter birds pair up first.</div></div>
-        <div class="card notes"><h4>Scribbles</h4><div class="c"><p>Carotenoids = same pigments as carrots &amp; tomatoes.</p><p>Flock name: a <b>flamboyance</b>. Best word I’ve learned this month.</p><p>Look up: do other pink animals work the same way? (salmon?)</p></div></div>
-        <div class="card srcs"><h4>Sources</h4><div class="c"><div><span class="ic" style="background:var(--black)"></span>fieldnotes.org</div><div><span class="ic" style="background:#ccc"></span>wikipedia.org</div><div><span class="ic" style="background:var(--cobalt)"></span>zoo-diet.pdf</div></div></div>
+        <div class="card notes"><h4>Scribbles</h4><div class="c"><p>Carotenoids = same pigments as carrots &amp; tomatoes.</p><p>Flock name: a <b>flamboyance</b>. Best word I’ve learned this month.</p><p>Salmon &amp; shrimp: same trick, same pigment.</p></div></div>
+        <div class="card srcs"><h4>Sources</h4><div class="c"><div><span class="ic" style="background:var(--black)"></span>fieldnotes.org</div><div><span class="ic" style="background:var(--cobalt)"></span>openpedia.org</div></div></div>
       </div>
     </div>
   </div>
@@ -347,13 +460,14 @@ body { font-family: var(--ui); color: var(--ink); background: var(--cobalt); -we
   </div>
 </section>
 
-<svg class="cur" id="cur" viewBox="0 0 30 30"><path d="M5 3 L5 24 L10.5 18.5 L14.5 27 L18 25.5 L14 17.5 L22 17.5 Z" fill="#111" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/></svg>
+<div class="cur" id="cur"><svg viewBox="0 0 30 30"><path d="M5 3 L5 24 L10.5 18.5 L14.5 27 L18 25.5 L14 17.5 L22 17.5 Z" fill="#111" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/></svg><div class="ghost" id="ghost"></div></div>
+<div class="st-cap" id="st-cap"><div class="n" id="st-n">01</div><div class="tx" id="st-tx"><div class="t" id="st-t"></div><div class="s" id="st-s"></div></div><div class="dots" id="st-dots"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
 
 <script>
 const $ = (s) => document.querySelector(s);
 const PIC = '<svg viewBox="0 0 92 64" width="92" height="64"><rect y="44" width="92" height="20" fill="#1736A0" opacity=".5"/><ellipse cx="46" cy="38" rx="14" ry="9" fill="#EFEBE1"/><path d="M38 34 C26 22 34 8 44 12 C50 15 47 21 43 20" fill="none" stroke="#EFEBE1" stroke-width="4" stroke-linecap="round"/><path d="M46 46 L46 62 M52 46 L56 62" stroke="#0B0C10" stroke-width="2"/></svg>';
 function show(v) { document.querySelectorAll('.view').forEach(e => e.classList.toggle('on', e.id === 'v-' + v)); const c = $('#cur'); c.style.display = (v === 'brand' || v === 'title') ? 'none' : 'block'; if (v === 'title') requestAnimationFrame(() => requestAnimationFrame(() => $('#v-title').classList.add('go'))); }
-function route() { const h = (location.hash || '#browse').slice(1).split('/'); show(h[0] || 'browse'); if (h[1] === 'full') fillPanel(); }
+function route() { const h = (location.hash || '#browse').slice(1).split('/'); if (h[0] === 'story') { if (h[1] === 'still') storyStill(); else { storyReset(); show('story'); } return; } show(h[0] || 'browse'); if (h[1] === 'full') fillPanel(); }
 let clipCount = 0;
 function addClip(kind, html, extra) { const d = document.createElement('div'); d.className = 'clip ' + kind; d.innerHTML = html + (extra ? '<small>' + extra + '</small>' : ''); $('#pbody').appendChild(d); clipCount++; const dot = $('#extdot'); dot.textContent = clipCount; dot.classList.add('on'); return d; }
 function panel(on) { $('#panel').classList.toggle('on', on); }
@@ -367,6 +481,119 @@ function fillPanel() {
   addClip('quote', 'A flamingo that stops eating carotenoids slowly fades…', 'fieldnotes.org · highlight');
   document.querySelectorAll('.page .hl').forEach(h => h.classList.add('on'));
   $('#pagein').style.transform = 'translateY(-250px)';
+}
+
+/* ---------- story ---------- */
+let _gid = 0; const imgCopy = (sz) => { _gid++; let h = $('#st-img').innerHTML.replace(/dg1/g, 'dgc' + _gid); if (sz) h = h.replace('width="100%" height="100%"', sz); return h; };
+const sleep = (ms) => new Promise(r => setTimeout(r, ms));
+const C = () => $('#cur');
+function curNow(x, y, ms) { const c = C(); c.style.transition = `left ${ms}ms cubic-bezier(.4,0,.2,1), top ${ms}ms cubic-bezier(.4,0,.2,1)`; c.style.left = x + 'px'; c.style.top = y + 'px'; }
+async function curTo(x, y, ms = 750) { curNow(x, y, ms); await sleep(ms + 40); }
+async function curToEl(el, ms = 750, dx = 0, dy = 0) { const b = (typeof el === 'string' ? $(el) : el).getBoundingClientRect(); await curTo(b.left + b.width / 2 + dx, b.top + b.height / 2 + dy, ms); }
+async function click() { C().classList.add('down'); await sleep(140); C().classList.remove('down'); await sleep(140); }
+let capN = 0;
+async function cap(n, t, sub) { const tx = $('#st-tx'); tx.classList.add('out'); await sleep(300); $('#st-n').textContent = String(n).padStart(2, '0'); $('#st-t').textContent = t; $('#st-s').textContent = sub; document.querySelectorAll('#st-dots i').forEach((d, i) => d.classList.toggle('on', i < n)); tx.classList.remove('out'); }
+async function typeIn(el, txt) { el.classList.add('typing'); el.innerHTML = '<span class="ty"></span><span class="caret"></span>'; const t = el.querySelector('.ty'); for (const ch of txt) { t.textContent += ch; await sleep(40 + Math.random() * 38); } await sleep(380); }
+function resetCompose() { const c = $('#st-compose'); c.classList.remove('typing'); c.innerHTML = 'Jot a thought… <span style="margin-left:auto;font-size:11px">return to save</span>'; }
+function stClip(kind, html, extra) { const e = $('#st-empty'); if (e) e.remove(); const d = document.createElement('div'); d.className = 'clip ' + kind; d.innerHTML = html + (extra ? '<small>' + extra + '</small>' : ''); $('#st-pbody').insertBefore(d, $('.st-droplab')); return d; }
+async function toast(t) { const e = $('#st-toast'); e.textContent = t; e.classList.add('on'); await sleep(1700); e.classList.remove('on'); }
+function wrapWords(el) { el.innerHTML = el.textContent.split(/(?<=\s)/).map(w => '<span class="w">' + w + '</span>').join(''); }
+async function selectAcross(el) { const ws = [...el.querySelectorAll('.w')]; const r0 = ws[0].getBoundingClientRect(); await curTo(r0.left + 1, r0.top + r0.height / 2, 850); C().classList.add('down'); await sleep(160); for (const w of ws) { w.classList.add('sel'); const r = w.getBoundingClientRect(); curNow(r.right - 2, r.top + r.height / 2, 60); await sleep(62); } await sleep(150); C().classList.remove('down'); }
+async function dragInto(fromEl, ghostHTML, isImg) { await curToEl(fromEl, 700); C().classList.add('down'); await sleep(180); const g = $('#ghost'); g.className = 'ghost' + (isImg ? ' img' : ''); g.innerHTML = ghostHTML; requestAnimationFrame(() => g.classList.add('on')); const b = $('#st-pbody').getBoundingClientRect(); await curTo(b.left + b.width * .32, b.top + b.height * .5, 1150); $('#st-pbody').classList.add('drop'); await curTo(b.left + b.width * .42, b.top + b.height * .56, 420); await sleep(500); g.classList.remove('on'); C().classList.remove('down'); $('#st-pbody').classList.remove('drop'); await sleep(120); }
+function focusApp(n) { $('#st-app').textContent = n; }
+
+function storyReset() {
+  wrapWords($('#st-hl'));
+  $('#st-scrib').classList.remove('on'); $('#st-saf').style.width = '1232px';
+}
+async function playStory() {
+  document.body.classList.add('storymode');
+  $('#v-title .t3').textContent = 'A quick-note desktop app for macOS';
+  show('title'); await sleep(3000);
+  storyReset(); show('story'); curNow(760, 470, 0); await sleep(60);
+  $('#st-cap').classList.add('on');
+  // 1 browsing
+  await cap(1, 'You’re browsing as usual', 'Reading an article in Safari. Scrib waits quietly in the menu bar.');
+  await sleep(900);
+  await curTo(700, 420, 900);
+  $('#st-pagein').style.transform = 'translateY(-190px)'; await sleep(1500);
+  await sleep(700);
+  // 2 notice something
+  await cap(2, 'Something catches your eye', 'Select the line you don’t want to lose.');
+  await sleep(700);
+  await selectAcross($('#st-hl'));
+  await sleep(900);
+  // 3 open scrib
+  await cap(3, 'Open Scrib from anywhere', 'One shortcut. Scrib opens as its own window, right beside Safari.');
+  await sleep(500);
+  $('#st-keys').classList.add('on'); await sleep(450);
+  const ks = document.querySelectorAll('#st-keys .k');
+  for (const k of ks) { k.classList.add('dn'); await sleep(170); }
+  await sleep(380); ks.forEach(k => k.classList.remove('dn')); await sleep(250);
+  $('#st-keys').classList.remove('on');
+  $('#st-saf').style.width = '780px'; await sleep(250);
+  $('#st-scrib').classList.add('on'); focusApp('Scrib');
+  await sleep(1900);
+  // 4 drag it in
+  await cap(4, 'Drag it into Scrib', 'Drop text, images or links. The source link comes with it.');
+  await sleep(600);
+  const mid = $('#st-hl').querySelectorAll('.w')[8];
+  await dragInto(mid, '“The famous pink arrives later, and only if the bird eats the right food…”', false);
+  stClip('quote', 'The famous pink arrives later, and only if the bird eats the right food: brine shrimp and blue-green algae…', 'fieldnotes.org · The pink is borrowed · 10:24');
+  $('#st-hl').querySelectorAll('.w').forEach(w => { w.classList.remove('sel'); w.classList.add('saved'); });
+  $('#st-src').innerHTML = '<i></i>Rabbit hole · started 10:24'; const h3 = $('#st-h3'); h3.style.opacity = 0; await sleep(300); h3.innerHTML = 'Flamingos, <em>why pink?</em>'; h3.style.opacity = 1;
+  toast('✓ Saved with a link back to fieldnotes.org');
+  await sleep(2300);
+  // 5 add a thought
+  await cap(5, 'Add what you think', 'Jot a thought before it floats off.');
+  await sleep(500);
+  await curToEl('#st-compose', 800); await click();
+  await typeIn($('#st-compose'), 'so the colour is basically a receipt for lunch');
+  stClip('think', 'so the colour is basically a receipt for lunch', 'my thought · 10:25'); resetCompose();
+  await sleep(1800);
+  // 6 keep surfing
+  await cap(6, 'Keep surfing, keep collecting', 'Switch tabs or sites. Scrib stays open beside you.');
+  await sleep(500);
+  await curToEl('#st-t2', 900); await click(); focusApp('Safari');
+  $('#st-t1').classList.remove('on'); $('#st-t2').classList.add('on'); $('#st-url').innerHTML = '🔒 <b>openpedia.org</b>/wiki/carotenoid';
+  $('#st-pagein').style.transition = 'none'; $('#st-pagein').style.transform = 'none'; $('#st-pg1').classList.remove('on'); $('#st-pg2').classList.add('on');
+  await sleep(1300);
+  await dragInto($('#st-img'), imgCopy(), true); focusApp('Scrib');
+  stClip('pic', '<div class="im">' + imgCopy('width="92" height="64"') + '</div><span>Saved image<br><b style="color:#fff">openpedia.org · Carotenoid</b></span>');
+  toast('✓ Image saved with its page');
+  await sleep(1600);
+  await curToEl('#st-mq', 700); await click(); $('#st-mnote').classList.remove('on'); $('#st-mq').classList.add('on');
+  await curToEl('#st-compose', 500); await click();
+  await typeIn($('#st-compose'), 'why do lobsters only turn red when cooked?');
+  stClip('ask', 'Why do lobsters only turn red when cooked?'); resetCompose();
+  await sleep(1900);
+  // 7 later
+  await cap(7, 'Come back to it later', 'Open your Scrib library. Every find is filed, with its source.');
+  await sleep(500);
+  await curToEl('#st-mk', 1000); $('#st-mk').classList.add('act'); await click(); $('#st-menu').classList.add('on');
+  await sleep(600);
+  await curToEl('#st-openlib', 600, -40); $('#st-openlib').classList.add('hi'); await sleep(400); await click();
+  $('#st-menu').classList.remove('on'); $('#st-mk').classList.remove('act');
+  show('app'); $('#v-app .appwin').classList.add('libin');
+  await sleep(1700);
+  await curToEl('#v-app .doc .q', 900); await sleep(900);
+  await curToEl('#v-app .card.syn', 900); await sleep(1100);
+  await curToEl('#v-app .binder .it.on', 900); await sleep(1500);
+  $('#st-cap').classList.remove('on'); await sleep(400);
+  $('#v-title').classList.remove('go'); show('title'); await sleep(3200);
+}
+function storyStill() {
+  document.body.classList.add('storymode', 'static'); storyReset(); show('story');
+  $('#st-saf').style.transition = 'none'; $('#st-saf').style.width = '780px';
+  $('#st-scrib').style.transition = 'none'; $('#st-scrib').classList.add('on'); focusApp('Scrib');
+  $('#st-pagein').style.transition = 'none'; $('#st-pagein').style.transform = 'translateY(-190px)';
+  $('#st-hl').querySelectorAll('.w').forEach(w => w.classList.add('saved'));
+  $('#st-src').innerHTML = '<i></i>Rabbit hole · started 10:24'; $('#st-h3').style.opacity = 1; $('#st-h3').innerHTML = 'Flamingos, <em>why pink?</em>';
+  stClip('quote', 'The famous pink arrives later, and only if the bird eats the right food: brine shrimp and blue-green algae…', 'fieldnotes.org · The pink is borrowed · 10:24');
+  stClip('think', 'so the colour is basically a receipt for lunch', 'my thought · 10:25');
+  stClip('pic', '<div class="im">' + imgCopy('width="92" height="64"') + '</div><span>Saved image<br><b style="color:#fff">openpedia.org · Carotenoid</b></span>');
+  stClip('ask', 'Why do lobsters only turn red when cooked?');
+  curNow(560, 610, 0);
 }
 window.addEventListener('hashchange', route);
 route();
